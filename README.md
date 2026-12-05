@@ -1,19 +1,23 @@
 # Linux Administration & DevOps Security Lab
 
-A hands-on learning repository documenting my journey in Linux system administration, security, and DevOps using Ubuntu Server.
+A practical Linux administration and security repository documenting system configuration, server operations, network management, security controls, and DevOps-related workflows using Ubuntu Server.
 
-This repository contains practical exercises, commands, explanations, troubleshooting notes, and projects completed in a virtual Linux environment.
+The repository contains structured technical modules, command references, configuration examples, execution results, troubleshooting procedures, and documented infrastructure exercises performed in a virtual Linux environment.
 
-## Learning Environment
+## Environment
 
-- **Operating System:** Ubuntu Server 24.04.5 LTS
-- **Architecture:** ARM64 (aarch64)
-- **Virtualization:** UTM
-- **Host Machine:** macOS
-- **Remote Access:** SSH
-- **Shell:** Bash
+| Component | Configuration |
+|---|---|
+| Operating System | Ubuntu Server 24.04.5 LTS |
+| Architecture | ARM64 (aarch64) |
+| Virtualization | UTM |
+| Host Machine | macOS |
+| Remote Administration | SSH |
+| Shell | Bash |
 
-## Learning Roadmap
+## Technical Roadmap
+
+The repository is organized into 15 modules covering Linux system administration, security, storage, automation, and DevOps tooling.
 
 | # | Module | Status |
 |---|---|---|
@@ -33,72 +37,130 @@ This repository contains practical exercises, commands, explanations, troublesho
 | 14 | Nginx and Web Servers | Planned |
 | 15 | DevOps Tools | Planned |
 
-## Topics Covered So Far
+## Technical Coverage
 
-### Linux Fundamentals
-- Linux system information and identification
-- Basic Linux commands
-- User and group identity
-- Linux command-line navigation
+### 01. Linux Fundamentals
 
-### Files and Directories
-- File and directory management
-- Linux permissions and ownership
-- Numeric and symbolic permissions
-- Hard links and symbolic links
-- Advanced file searching with `find`
-- Filtering, sorting, and counting files
+- System information and identification.
+- Linux command-line operations.
+- User and group identity.
+- Filesystem navigation.
+- Essential Linux administration commands.
 
-### Users, Groups and Permissions
-- User and group administration
-- UID and GID investigation
-- Primary and supplementary groups
-- Login shells and home directories
-- Password and account management
-- Account and group inventory
+### 02. Files and Directories
 
-### Process Management
-- Process inspection and monitoring
-- Process IDs and signals
-- Process priorities
-- Background and foreground jobs
+- File and directory management.
+- Permissions and ownership.
+- Numeric and symbolic permissions.
+- Hard links and symbolic links.
+- File discovery using `find`.
+- Filtering, sorting, and counting files.
 
-### systemd and Services
-- Service management
-- Systemd units
-- Service status and troubleshooting
-- Boot-time service configuration
-- Journal inspection
+### 03. Users, Groups and Permissions
 
-### SSH and Remote Administration
-- SSH server configuration
-- SSH key-based authentication
-- Remote administration
-- SSH security and troubleshooting
+- User and group administration.
+- UID and GID investigation.
+- Primary and supplementary groups.
+- Login shells and home directories.
+- Password and account management.
+- User and group inventory.
 
-### Networking
-- Network interfaces and IP configuration
-- Routing and DNS investigation
-- Connectivity testing
-- Network troubleshooting
+### 04. Process Management
 
-### Firewall and Linux Security
-- UFW firewall configuration
-- Incoming and outgoing traffic rules
-- SSH access protection
-- Fail2ban installation and configuration
-- Security verification
+- Process inspection and monitoring.
+- Process IDs and signals.
+- Process priorities.
+- Foreground and background jobs.
+- Process management commands.
 
-### Package Management
-- APT and DPKG
-- Package installation and removal
-- Repository configuration
-- Package dependencies and versions
-- Package logs and troubleshooting
-- Snap package management
+### 05. systemd and Services
 
-### Storage and Filesystems
-- Currently in progress
+- systemd service management.
+- Unit files and service configuration.
+- Service status inspection.
+- Service troubleshooting.
+- Boot-time service configuration.
+- Journal inspection.
+
+### 06. SSH and Remote Administration
+
+- SSH server configuration.
+- SSH key-based authentication.
+- Remote server administration.
+- SSH security configuration.
+- Connectivity troubleshooting.
+
+### 07. Networking
+
+- Network interface configuration.
+- IP address investigation.
+- Routing and DNS inspection.
+- Connectivity testing.
+- Network troubleshooting.
+
+### 08. Firewall and Linux Security
+
+- UFW installation and configuration.
+- Incoming and outgoing firewall rules.
+- SSH access protection.
+- Fail2ban installation and configuration.
+- Firewall and security verification.
+
+### 09. Package Management
+
+- APT and DPKG operations.
+- Package installation and removal.
+- Repository configuration.
+- Dependency management.
+- Package version inspection.
+- Package logs and troubleshooting.
+- Snap package management.
+
+### 10. Storage and Filesystems
+
+<badge color="info">In Progress</badge>
+
+Planned technical coverage:
+
+- Disk and partition inspection.
+- Filesystem management.
+- Mounting and unmounting storage.
+- Disk space and inode monitoring.
+- Swap configuration.
+- Logical Volume Management (LVM).
+- Storage troubleshooting.
+
+### 11–15. Upcoming Modules
+
+**Logs and Monitoring**
+- System logs and journal analysis.
+- Log inspection and filtering.
+- Resource monitoring.
+- Service and system diagnostics.
+
+**Bash Scripting and Automation**
+- Shell scripting.
+- Variables, conditions, and loops.
+- Functions and exit codes.
+- Automation and script validation.
+
+**Backup and Recovery**
+- Backup strategies.
+- Archive creation and verification.
+- Retention policies.
+- Recovery procedures.
+
+**Nginx and Web Servers**
+- Nginx installation and configuration.
+- Reverse proxy fundamentals.
+- Virtual hosts and web server operations.
+- Service troubleshooting.
+
+**DevOps Tools**
+- Git and GitHub workflows.
+- Docker fundamentals.
+- CI/CD concepts.
+- Infrastructure automation.
 
 ## Repository Structure
 
@@ -123,21 +185,44 @@ linux-devops-security-lab/
 └── README.md
 ```
 
-## Learning Approach
+Each module maintains its own documentation and supporting materials, including relevant commands, configuration examples, screenshots, and troubleshooting notes.
 
-Each practical exercise is documented with:
+## Documentation Standards
 
-1. Objective
-2. Linux commands used
-3. Practical execution
-4. Expected or observed output
-5. Explanation of the result
-6. Troubleshooting notes and lessons learned
+Practical exercises are documented using a consistent technical structure:
 
-## Goal
+1. **Objective** — The administrative task or system configuration being addressed.
+2. **Commands and Tools** — Linux commands and utilities involved.
+3. **Implementation** — Configuration and execution procedures.
+4. **Results** — Observed command output and system behavior.
+5. **Technical Explanation** — Description of the configuration and its effect.
+6. **Troubleshooting** — Errors encountered, diagnostic steps, and resolutions.
 
-Build strong practical Linux administration, security, and DevOps skills through hands-on exercises and real-world projects while maintaining a documented technical portfolio.
+This structure provides a consistent reference for system administration procedures and configuration changes.
 
----
+## Project Objectives
 
-*This repository is continuously updated as I learn and complete new practical exercises.*
+The repository focuses on developing and documenting capabilities in:
+
+- Linux server administration.
+- User, group, and permission management.
+- Process and service operations.
+- SSH and remote system administration.
+- Linux networking and firewall configuration.
+- Server security and access controls.
+- Storage and filesystem management.
+- Bash automation and operational scripting.
+- Backup, monitoring, and recovery procedures.
+- DevOps tools and infrastructure workflows.
+
+## Project Status
+
+The repository is actively maintained. Completed modules contain documented technical exercises, while ongoing modules are updated as additional configurations, verification procedures, and troubleshooting documentation are completed.
+
+## Author
+
+**Umar Arshad**
+
+GitHub: [umararshad0](https://github.com/umararshad0)
+
+Repository: [linux-devops-security-lab](https://github.com/umararshad0/linux-devops-security-lab)
