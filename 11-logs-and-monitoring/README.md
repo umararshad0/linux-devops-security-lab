@@ -34,80 +34,80 @@ A total of 50 practical tasks are planned.
 
 ### Section 1 — Logging Fundamentals
 
-- [ ] 01. Inspect the `/var/log` directory.
-- [ ] 02. Identify important system log files.
-- [ ] 03. Inspect logging-related running processes.
-- [ ] 04. Identify the system logging service.
-- [ ] 05. Review the system logging architecture.
+- [x] 01. Inspect the `/var/log` directory.
+- [x] 02. Identify important system log files.
+- [x] 03. Inspect logging-related running processes.
+- [x] 04. Identify the system logging service.
+- [x] 05. Review the system logging architecture.
 
 ### Section 2 — Journalctl Fundamentals
 
-- [ ] 06. Display recent system journal entries.
-- [ ] 07. Display journal entries from the current boot.
-- [ ] 08. Display journal entries from the previous boot, if available.
-- [ ] 09. Filter journal entries by priority.
-- [ ] 10. Filter journal entries by time range.
-- [ ] 11. Display journal entries for a specific systemd unit.
-- [ ] 12. Inspect journal storage usage.
+- [x] 06. Display recent system journal entries.
+- [x] 07. Display journal entries from the current boot.
+- [x] 08. Display journal entries from the previous boot, if available.
+- [x] 09. Filter journal entries by priority.
+- [x] 10. Filter journal entries by time range.
+- [x] 11. Display journal entries for a specific systemd unit.
+- [x] 12. Inspect journal storage usage.
 
 ### Section 3 — Systemd Service Logs
 
-- [ ] 13. Inspect the systemd journal service.
-- [ ] 14. Review SSH service logs.
-- [ ] 15. Review cron service logs.
-- [ ] 16. Inspect system service failures.
-- [ ] 17. Identify failed systemd units.
-- [ ] 18. Investigate a service using journalctl.
+- [x] 13. Inspect the systemd journal service.
+- [x] 14. Review SSH service logs.
+- [x] 15. Review cron service logs.
+- [x] 16. Inspect system service failures.
+- [x] 17. Identify failed systemd units.
+- [x] 18. Investigate a service using journalctl.
 
 ### Section 4 — Authentication and SSH Logs
 
-- [ ] 19. Locate authentication-related log files.
-- [ ] 20. Inspect recent authentication events.
-- [ ] 21. Review successful login activity.
-- [ ] 22. Review failed authentication attempts.
-- [ ] 23. Inspect SSH authentication events.
-- [ ] 24. Identify login history using system utilities.
+- [x] 19. Locate authentication-related log files.
+- [x] 20. Inspect recent authentication events.
+- [x] 21. Review successful login activity.
+- [x] 22. Review failed authentication attempts.
+- [x] 23. Inspect SSH authentication events.
+- [x] 24. Identify login history using system utilities.
 
 ### Section 5 — Kernel Logs
 
-- [ ] 25. Display kernel messages using dmesg.
-- [ ] 26. Filter kernel messages by priority.
-- [ ] 27. Inspect hardware-related messages.
-- [ ] 28. Review storage and filesystem messages.
-- [ ] 29. Investigate kernel warnings and errors.
+- [x] 25. Display kernel messages using dmesg.
+- [x] 26. Filter kernel messages by priority.
+- [x] 27. Inspect hardware-related messages.
+- [x] 28. Review storage and filesystem messages.
+- [x] 29. Investigate kernel warnings and errors.
 
 ### Section 6 — Log Files and Permissions
 
-- [ ] 30. Inspect log file sizes.
-- [ ] 31. Examine the syslog file, if present.
-- [ ] 32. Inspect authentication log permissions.
-- [ ] 33. Identify log file ownership.
-- [ ] 34. Inspect application and service logs.
-- [ ] 35. Identify log files consuming the most space.
+- [x] 30. Inspect log file sizes.
+- [x] 31. Examine the syslog file, if present.
+- [x] 32. Inspect authentication log permissions.
+- [x] 33. Identify log file ownership.
+- [x] 34. Inspect application and service logs.
+- [x] 35. Identify log files consuming the most space.
 
 ### Section 7 — Log Rotation
 
-- [ ] 36. Inspect logrotate installation.
-- [ ] 37. Review the main logrotate configuration.
-- [ ] 38. Inspect individual logrotate rules.
-- [ ] 39. Perform a logrotate configuration check.
-- [ ] 40. Perform a logrotate debug run.
+- [x] 36. Inspect logrotate installation.
+- [x] 37. Review the main logrotate configuration.
+- [x] 38. Inspect individual logrotate rules.
+- [x] 39. Perform a logrotate configuration check.
+- [x] 40. Perform a logrotate debug run.
 
 ### Section 8 — Monitoring and Disk Usage
 
-- [ ] 41. Inspect system journal disk usage.
-- [ ] 42. Review journal retention settings.
-- [ ] 43. Monitor log growth.
-- [ ] 44. Inspect system resource usage.
-- [ ] 45. Review system activity and monitoring tools.
+- [x] 41. Inspect system journal disk usage.
+- [x] 42. Review journal retention settings.
+- [x] 43. Monitor log growth.
+- [x] 44. Inspect system resource usage.
+- [x] 45. Review system activity and monitoring tools.
 
 ### Section 9 — Troubleshooting and Verification
 
-- [ ] 46. Investigate a system service warning.
-- [ ] 47. Analyze a failed service using journalctl.
-- [ ] 48. Investigate authentication-related events.
-- [ ] 49. Verify logging service operation.
-- [ ] 50. Perform a final logging and monitoring review.
+- [x] 46. Investigate a system service warning.
+- [x] 47. Analyze a failed service using journalctl.
+- [x] 48. Investigate authentication-related events.
+- [x] 49. Verify logging service operation.
+- [x] 50. Perform a final logging and monitoring review.
 
 ## Safety Considerations
 
