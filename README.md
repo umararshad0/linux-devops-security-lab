@@ -33,7 +33,7 @@ The repository is organized into 15 modules covering Linux system administration
 | 10 | Storage and Filesystems | Completed |
 | 11 | Logs and Monitoring | Completed |
 | 12 | Bash Scripting and Automation | Completed |
-| 13 | Backup and Recovery | Partially Completed |
+| 13 | Backup and Recovery | Completed |
 | 14 | Nginx and Web Servers | Completed |
 | 15 | DevOps Tools | Completed |
 
@@ -164,6 +164,30 @@ The repository is organized into 15 modules covering Linux system administration
 - Docker images, containers, networking, and volumes.
 - Docker Compose and Ansible fundamentals.
 - Deployment automation and end-to-end validation.
+
+## Module Evidence Screenshots
+
+The following screenshots will provide a visual record of the practical work
+completed in each module. Each image is intended to summarize the key commands,
+configurations, and verification results for that module.
+
+| Module | Evidence |
+|---|---|
+| 01 | ![Module 01 evidence](screenshots/module-01.png) |
+| 02 | ![Module 02 evidence](screenshots/module-02.png) |
+| 03 | ![Module 03 evidence](screenshots/module-03.png) |
+| 04 | ![Module 04 evidence](screenshots/module-04.png) |
+| 05 | ![Module 05 evidence](screenshots/module-05.png) |
+| 06 | ![Module 06 evidence](screenshots/module-06.png) |
+| 07 | ![Module 07 evidence](screenshots/module-07.png) |
+| 08 | ![Module 08 evidence](screenshots/module-08.png) |
+| 09 | ![Module 09 evidence](screenshots/module-09.png) |
+| 10 | ![Module 10 evidence](screenshots/module-10.png) |
+| 11 | ![Module 11 evidence](screenshots/module-11.png) |
+| 12 | ![Module 12 evidence](screenshots/module-12.png) |
+| 13 | ![Module 13 evidence](screenshots/module-13.png) |
+| 14 | ![Module 14 evidence](screenshots/module-14.png) |
+| 15 | ![Module 15 evidence](screenshots/module-15.png) |
 
 ## Repository Structure
 
