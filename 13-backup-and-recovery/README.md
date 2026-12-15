@@ -21,8 +21,8 @@ The practical exercises use controlled test data and non-destructive operations 
 
 ### Section 1 — Backup Fundamentals
 
-- [ ] 01. Understand backup concepts, objectives, and recovery requirements.
-- [ ] 02. Identify full, incremental, and differential backup strategies.
+- [x] 01. Understand backup concepts, objectives, and recovery requirements.
+- [x] 02. Identify full, incremental, and differential backup strategies.
 - [x] 03. Create a dedicated backup lab directory structure.
 - [x] 04. Create controlled sample files for backup testing.
 - [x] 05. Create a basic file-level backup using cp.
@@ -37,9 +37,9 @@ The practical exercises use controlled test data and non-destructive operations 
 - [x] 11. Verify recovered content and integrity.
 - [x] 12. Back up multiple files into a dedicated backup directory.
 - [x] 13. Back up an entire directory structure.
-- [ ] 14. Preserve file permissions and timestamps during copying.
-- [ ] 15. Use cp options to manage backup behavior safely.
-- [ ] 16. Verify directory backups using recursive comparisons.
+- [x] 14. Preserve file permissions and timestamps during copying.
+- [x] 15. Use cp options to manage backup behavior safely.
+- [x] 16. Verify directory backups using recursive comparisons.
 
 ### Section 3 — Archiving and Compression
 
@@ -47,21 +47,21 @@ The practical exercises use controlled test data and non-destructive operations 
 - [x] 18. List archive contents without extracting them.
 - [x] 19. Extract an archive into a controlled recovery directory.
 - [x] 20. Create a gzip-compressed backup archive.
-- [ ] 21. Create and inspect bzip2 and xz compressed archives.
-- [ ] 22. Compare archive sizes and compression results.
+- [x] 21. Create and inspect bzip2 and xz compressed archives.
+- [x] 22. Compare archive sizes and compression results.
 - [x] 23. Verify compressed archives before extraction.
 - [x] 24. Restore files from compressed archives.
 
 ### Section 4 — Synchronization and Rsync
 
-- [ ] 25. Understand file synchronization and backup differences.
-- [ ] 26. Synchronize test directories using rsync.
-- [ ] 27. Inspect rsync output and identify copied files.
-- [ ] 28. Use rsync archive mode to preserve file metadata.
-- [ ] 29. Preview synchronization changes using dry-run mode.
-- [ ] 30. Synchronize updates and verify destination contents.
-- [ ] 31. Understand deletion behavior and safe rsync options.
-- [ ] 32. Test controlled recovery from a synchronized backup.
+- [x] 25. Understand file synchronization and backup differences.
+- [x] 26. Synchronize test directories using rsync.
+- [x] 27. Inspect rsync output and identify copied files.
+- [x] 28. Use rsync archive mode to preserve file metadata.
+- [x] 29. Preview synchronization changes using dry-run mode.
+- [x] 30. Synchronize updates and verify destination contents.
+- [x] 31. Understand deletion behavior and safe rsync options.
+- [x] 32. Test controlled recovery from a synchronized backup.
 
 ### Section 5 — Backup Integrity and Recovery
 
@@ -76,19 +76,19 @@ The practical exercises use controlled test data and non-destructive operations 
 
 ### Section 6 — Automation and Retention
 
-- [ ] 41. Create a reusable Bash backup script.
-- [ ] 42. Add input validation and backup destination checks.
-- [ ] 43. Implement timestamped backup naming.
-- [ ] 44. Add logging and error handling to the backup script.
-- [ ] 45. Implement safe retention rules for old test backups.
-- [ ] 46. Add a dry-run option for backup and retention operations.
-- [ ] 47. Schedule a controlled backup using cron or a systemd timer.
+- [x] 41. Create a reusable Bash backup script.
+- [x] 42. Add input validation and backup destination checks.
+- [x] 43. Implement timestamped backup naming.
+- [x] 44. Add logging and error handling to the backup script.
+- [x] 45. Implement safe retention rules for old test backups.
+- [x] 46. Add a dry-run option for backup and retention operations.
+- [x] 47. Schedule a controlled backup using cron or a systemd timer.
 
 ### Section 7 — Testing and Documentation
 
-- [ ] 48. Test backup automation with controlled sample data.
-- [ ] 49. Validate backup consistency, recovery, and failure handling.
-- [ ] 50. Document, review, and finalize the backup and recovery procedures.
+- [x] 48. Test backup automation with controlled sample data.
+- [x] 49. Validate backup consistency, recovery, and failure handling.
+- [x] 50. Document, review, and finalize the backup and recovery procedures.
 
 ## Practical Results
 
@@ -109,10 +109,10 @@ Results, command examples, backup integrity checks, recovery tests, script behav
 
 ## Completion Status
 
-- [ ] Backup fundamentals and strategies completed.
-- [ ] File and directory backup exercises completed.
-- [ ] Archiving and compression completed.
-- [ ] Rsync and synchronization completed.
-- [ ] Backup integrity and recovery testing completed.
-- [ ] Automation, retention, testing, and documentation completed.
+- [x] Backup fundamentals and strategies completed.
+- [x] File and directory backup exercises completed.
+- [x] Archiving and compression completed.
+- [x] Rsync and synchronization completed.
+- [x] Backup integrity and recovery testing completed.
+- [x] Automation, retention, testing, and documentation completed.
 
