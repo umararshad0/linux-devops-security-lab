@@ -30,12 +30,12 @@ The repository is organized into 15 modules covering Linux system administration
 | 07 | Networking | Completed |
 | 08 | Firewall and Linux Security | Completed |
 | 09 | Package Management | Completed |
-| 10 | Storage and Filesystems | In Progress |
-| 11 | Logs and Monitoring | Planned |
-| 12 | Bash Scripting and Automation | Planned |
-| 13 | Backup and Recovery | Planned |
-| 14 | Nginx and Web Servers | Planned |
-| 15 | DevOps Tools | Planned |
+| 10 | Storage and Filesystems | Completed |
+| 11 | Logs and Monitoring | Completed |
+| 12 | Bash Scripting and Automation | Completed |
+| 13 | Backup and Recovery | Partially Completed |
+| 14 | Nginx and Web Servers | Completed |
+| 15 | DevOps Tools | Completed |
 
 ## Technical Coverage
 
@@ -118,74 +118,92 @@ The repository is organized into 15 modules covering Linux system administration
 
 ### 10. Storage and Filesystems
 
-<badge color="info">In Progress</badge>
-
-Planned technical coverage:
-
 - Disk and partition inspection.
-- Filesystem management.
+- Filesystem and storage management.
 - Mounting and unmounting storage.
 - Disk space and inode monitoring.
-- Swap configuration.
-- Logical Volume Management (LVM).
+- Swap and LVM fundamentals.
 - Storage troubleshooting.
 
-### 11–15. Upcoming Modules
+### 11. Logs and Monitoring
 
-**Logs and Monitoring**
 - System logs and journal analysis.
 - Log inspection and filtering.
-- Resource monitoring.
+- Resource and process monitoring.
 - Service and system diagnostics.
+- Troubleshooting using system evidence.
 
-**Bash Scripting and Automation**
-- Shell scripting.
-- Variables, conditions, and loops.
-- Functions and exit codes.
-- Automation and script validation.
+### 12. Bash Scripting and Automation
 
-**Backup and Recovery**
-- Backup strategies.
-- Archive creation and verification.
-- Retention policies.
-- Recovery procedures.
+- Bash scripting fundamentals.
+- Variables, conditions, loops, and functions.
+- Exit codes and input validation.
+- Automation scripts and scheduled tasks.
+- Script testing and troubleshooting.
 
-**Nginx and Web Servers**
+### 13. Backup and Recovery
+
+- Backup fundamentals and file-level backups.
+- Archive creation, compression, and verification.
+- Backup integrity checks and recovery procedures.
+- Advanced rsync and automated retention exercises remain outstanding.
+
+### 14. Nginx and Web Servers
+
 - Nginx installation and configuration.
-- Reverse proxy fundamentals.
-- Virtual hosts and web server operations.
-- Service troubleshooting.
+- Server blocks and virtual hosts.
+- Access controls and web server security.
+- TLS and HTTPS configuration.
+- Reverse proxy operations and troubleshooting.
 
-**DevOps Tools**
+### 15. DevOps Tools
+
 - Git and GitHub workflows.
-- Docker fundamentals.
-- CI/CD concepts.
-- Infrastructure automation.
+- Build and validation scripts.
+- GitHub Actions CI pipeline.
+- Docker images, containers, networking, and volumes.
+- Docker Compose and Ansible fundamentals.
+- Deployment automation and end-to-end validation.
 
 ## Repository Structure
 
 ```text
 linux-devops-security-lab/
 ├── 01-linux-fundamentals/
+│   └── README.md
 ├── 02-files-and-directories/
+│   └── README.md
 ├── 03-users-groups-permissions/
+│   └── README.md
 ├── 04-process-management/
+│   └── README.md
 ├── 05-systemd-services/
+│   └── README.md
 ├── 06-ssh-remote-administration/
+│   └── README.md
 ├── 07-networking/
+│   └── README.md
 ├── 08-firewall-linux-security/
+│   └── README.md
 ├── 09-package-management/
+│   └── README.md
 ├── 10-storage-and-filesystems/
+│   └── README.md
 ├── 11-logs-and-monitoring/
-├── 12-bash-scripting/
+│   └── README.md
+├── 12-bash-scripting-and-automation/
+│   └── README.md
 ├── 13-backup-and-recovery/
+│   └── README.md
 ├── 14-nginx-and-web-servers/
+│   └── README.md
 ├── 15-devops-tools/
-├── screenshots/
+│   └── README.md
+├── .gitignore
 └── README.md
 ```
 
-Each module maintains its own documentation and supporting materials, including relevant commands, configuration examples, screenshots, and troubleshooting notes.
+Each module maintains its own README with practical exercises, commands, configuration examples, results, and troubleshooting notes.
 
 ## Documentation Standards
 
@@ -217,7 +235,12 @@ The repository focuses on developing and documenting capabilities in:
 
 ## Project Status
 
-The repository is actively maintained. Completed modules contain documented technical exercises, while ongoing modules are updated as additional configurations, verification procedures, and troubleshooting documentation are completed.
+Modules 01–12 and 14–15 have completed their core practical work and documentation.
+Module 13 contains verified backup, archive, integrity, and recovery exercises;
+advanced rsync and automated backup-retention exercises remain outstanding.
+
+The repository contains 15 structured modules. Documentation and Git finalization
+are being completed as the final repository milestone.
 
 ## Author
 
