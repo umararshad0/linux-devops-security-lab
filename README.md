@@ -33,7 +33,7 @@ The repository is organized into 15 modules covering Linux system administration
 | 10 | Storage and Filesystems | Completed |
 | 11 | Logs and Monitoring | Completed |
 | 12 | Bash Scripting and Automation | Completed |
-| 13 | Backup and Recovery | Completed |
+| 13 | Backup and Recovery | Core completed; advanced exercises pending |
 | 14 | Nginx and Web Servers | Completed |
 | 15 | DevOps Tools | Completed |
 
@@ -223,6 +223,8 @@ linux-devops-security-lab/
 │   └── README.md
 ├── 15-devops-tools/
 │   └── README.md
+├── screenshots/
+│   ├── module-01.png through module-15.png
 ├── .gitignore
 └── README.md
 ```
