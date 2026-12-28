@@ -190,3 +190,4 @@ These are recommendations and are not recorded results from this lab. Put overri
 - `PermitRootLogin no` blocks direct root logins.
 - `PasswordAuthentication no` requires another method, so confirm key login works first.
 - `KbdInteractiveAuthentication no` closes the other password prompt.
+- `MaxAuthTries 3` limits attempts per connection.
