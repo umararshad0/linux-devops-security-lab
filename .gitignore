@@ -5,3 +5,7 @@ id_rsa
 id_ed25519
 *.pem
 *.key
+
+# Environment files
+.env
+.env.*
