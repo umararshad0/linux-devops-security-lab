@@ -186,3 +186,5 @@ Completed using a local Ubuntu Server virtual machine and a macOS SSH client.
 ## Recommended SSH Hardening
 
 These are recommendations and are not recorded results from this lab. Put overrides in `/etc/ssh/sshd_config.d/00-hardening.conf`. SSH uses the first value it reads, so the early filename matters.
+
+- `PermitRootLogin no` blocks direct root logins.
