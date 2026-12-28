@@ -1,1 +1,7 @@
 .DS_Store
+
+# Private keys
+id_rsa
+id_ed25519
+*.pem
+*.key
