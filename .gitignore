@@ -9,3 +9,9 @@ id_ed25519
 # Environment files
 .env
 .env.*
+
+# Backup archives
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
