@@ -182,3 +182,21 @@ rsync --version
 **Module 6: SSH & Remote Administration — 80/80 tasks completed.**
 
 Completed using a local Ubuntu Server virtual machine and a macOS SSH client.
+
+## Recommended SSH Hardening
+
+These are recommendations and are not recorded results from this lab. Put overrides in `/etc/ssh/sshd_config.d/00-hardening.conf`. SSH uses the first value it reads, so the early filename matters.
+
+- `PermitRootLogin no` blocks direct root logins.
+- `PasswordAuthentication no` requires another method, so confirm key login works first.
+- `KbdInteractiveAuthentication no` closes the other password prompt.
+- `MaxAuthTries 3` limits attempts per connection.
+
+Keep your current session open while applying changes:
+
+```bash
+sudo sshd -t && sudo systemctl reload ssh
+sudo sshd -T | grep -Ei "permitrootlogin|passwordauthentication|kbdinteractive|maxauthtries"
+```
+
+Then confirm that a second terminal can log in.

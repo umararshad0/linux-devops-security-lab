@@ -1,1 +1,17 @@
 .DS_Store
+
+# Private keys
+id_rsa
+id_ed25519
+*.pem
+*.key
+
+# Environment files
+.env
+.env.*
+
+# Backup archives
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
