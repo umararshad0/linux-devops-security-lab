@@ -191,3 +191,12 @@ These are recommendations and are not recorded results from this lab. Put overri
 - `PasswordAuthentication no` requires another method, so confirm key login works first.
 - `KbdInteractiveAuthentication no` closes the other password prompt.
 - `MaxAuthTries 3` limits attempts per connection.
+
+Keep your current session open while applying changes:
+
+```bash
+sudo sshd -t && sudo systemctl reload ssh
+sudo sshd -T | grep -Ei "permitrootlogin|passwordauthentication|kbdinteractive|maxauthtries"
+```
+
+Then confirm that a second terminal can log in.
