@@ -93,11 +93,13 @@ fi
 echo
 echo "[5] Failed SSH Login Attempts"
 
-if command -v journalctl >/dev/null 2>&1; then
-    journalctl -u ssh --since "24 hours ago" --no-pager 2>/dev/null |
-        grep -ci "failed password" || true
+if ! command -v journalctl >/dev/null 2>&1; then
+    report_result INFO "journalctl unavailable"
+elif logs="$(journalctl -u ssh -u sshd --since "24 hours ago" --no-pager 2>/dev/null)"; then
+    count="$(grep -ci "failed password" <<< "$logs" || true)"
+    report_result INFO "Failed password events visible to this user: $count"
 else
-    echo "INFO: journalctl unavailable"
+    report_result REVIEW "Unable to read SSH logs"
 fi
 
 echo
