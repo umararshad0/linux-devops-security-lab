@@ -275,3 +275,9 @@ are being completed as the final repository milestone.
 GitHub: [umararshad0](https://github.com/umararshad0)
 
 Repository: [linux-devops-security-lab](https://github.com/umararshad0/linux-devops-security-lab)
+
+## Running the tests
+
+    make test
+
+Each script in `scripts/` also accepts `--help`.
