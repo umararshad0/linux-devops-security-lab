@@ -2,6 +2,12 @@
 
 set -u
 
+if [ "${1:-}" = "--help" ]; then
+    echo "Usage: bash scripts/security-audit/security_audit.sh [--help]"
+    echo "Read-only Linux security audit."
+    exit 0
+fi
+
 PASS_COUNT=0
 FAIL_COUNT=0
 REVIEW_COUNT=0
