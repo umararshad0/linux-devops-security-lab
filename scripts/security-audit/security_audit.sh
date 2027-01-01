@@ -80,10 +80,14 @@ fi
 echo
 echo "[4] Firewall Status"
 
-if command -v ufw >/dev/null 2>&1; then
-    ufw status
+if ! command -v ufw >/dev/null 2>&1; then
+    report_result INFO "UFW is not installed"
+elif ! status="$(ufw status 2>/dev/null)"; then
+    report_result REVIEW "Unable to read UFW status (try sudo)"
+elif grep -q "Status: active" <<< "$status"; then
+    report_result PASS "UFW is active"
 else
-    echo "INFO: UFW is not installed"
+    report_result FAIL "UFW is not active"
 fi
 
 echo
