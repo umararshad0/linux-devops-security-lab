@@ -32,3 +32,8 @@ Run:
     bash tests/security-monitoring/test_system_monitor.sh
 
 The utility is intended as a lightweight monitoring tool, not a replacement for production monitoring platforms.
+
+## Thresholds and exit codes
+
+Set CPU_THRESHOLD, MEMORY_THRESHOLD or DISK_THRESHOLD (1-100, default 80).
+Exit codes: 0 no warnings, 1 warnings, 2 invalid threshold.

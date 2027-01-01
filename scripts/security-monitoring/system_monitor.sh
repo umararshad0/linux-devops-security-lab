@@ -9,6 +9,13 @@ DISK_THRESHOLD="${DISK_THRESHOLD:-80}"
 OS_TYPE="$(uname -s)"
 WARNINGS=0
 
+for value in "$CPU_THRESHOLD" "$MEMORY_THRESHOLD" "$DISK_THRESHOLD"; do
+    if ! [[ "$value" =~ ^([1-9][0-9]?|100)$ ]]; then
+        echo "Invalid threshold: $value (use 1-100)" >&2
+        exit 2
+    fi
+done
+
 info() {
     printf '[INFO] %s\n' "$1"
 }

@@ -35,3 +35,8 @@ done
 
 echo "PASS: All monitoring sections are present."
 echo "PASS: System monitor syntax is valid."
+
+status=0
+CPU_THRESHOLD=abc bash "$SCRIPT" >/dev/null 2>&1 || status=$?
+[ "$status" -eq 2 ]
+echo "PASS: Invalid thresholds are rejected."

@@ -66,33 +66,44 @@ fi
 echo
 echo "[3] SSH Root Login Configuration"
 
-if command -v sshd >/dev/null 2>&1; then
-    sshd -T 2>/dev/null | grep -i '^permitrootlogin ' || \
-        echo "REVIEW: Unable to read effective SSH configuration"
+SSHD_BIN="$(command -v sshd || echo /usr/sbin/sshd)"
+if [ ! -x "$SSHD_BIN" ]; then
+    report_result INFO "SSH server is not installed"
+elif ! settings="$("$SSHD_BIN" -T 2>/dev/null)"; then
+    report_result REVIEW "Unable to read effective SSH configuration"
+elif grep -qx "permitrootlogin no" <<< "$settings"; then
+    report_result PASS "SSH root login is disabled"
 else
-    echo "INFO: SSH server is not installed"
+    report_result FAIL "SSH root login is not fully disabled"
 fi
 
 echo
 echo "[4] Firewall Status"
 
-if command -v ufw >/dev/null 2>&1; then
-    ufw status
+if ! command -v ufw >/dev/null 2>&1; then
+    report_result INFO "UFW is not installed"
+elif ! status="$(ufw status 2>/dev/null)"; then
+    report_result REVIEW "Unable to read UFW status (try sudo)"
+elif grep -q "Status: active" <<< "$status"; then
+    report_result PASS "UFW is active"
 else
-    echo "INFO: UFW is not installed"
+    report_result FAIL "UFW is not active"
 fi
 
 echo
 echo "[5] Failed SSH Login Attempts"
 
-if command -v journalctl >/dev/null 2>&1; then
-    journalctl -u ssh --since "24 hours ago" --no-pager 2>/dev/null |
-        grep -ci "failed password" || true
+if ! command -v journalctl >/dev/null 2>&1; then
+    report_result INFO "journalctl unavailable"
+elif logs="$(journalctl -u ssh -u sshd --since "24 hours ago" --no-pager 2>/dev/null)"; then
+    count="$(grep -ci "failed password" <<< "$logs" || true)"
+    report_result INFO "Failed password events visible to this user: $count"
 else
-    echo "INFO: journalctl unavailable"
+    report_result REVIEW "Unable to read SSH logs"
 fi
 
 echo
 echo "======================================"
 echo "          AUDIT COMPLETED"
+print_summary
 echo "======================================"
