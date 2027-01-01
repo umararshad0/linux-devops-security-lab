@@ -8,3 +8,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: for t in tests/*/*.sh; do bash "$t" || exit 1; done
+      - run: shellcheck -S error scripts/*/*.sh tests/*/*.sh
