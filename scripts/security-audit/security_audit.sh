@@ -105,4 +105,5 @@ fi
 echo
 echo "======================================"
 echo "          AUDIT COMPLETED"
+print_summary
 echo "======================================"
