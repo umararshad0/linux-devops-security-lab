@@ -8,7 +8,14 @@ echo "Testing system monitor..."
 
 bash -n "$SCRIPT"
 
-output="$(bash "$SCRIPT")"
+# Exit status 1 means findings were reported, which depends on the host.
+status=0
+output="$(bash "$SCRIPT")" || status=$?
+
+if [ "$status" -gt 1 ]; then
+    echo "FAIL: Script exited with status $status"
+    exit 1
+fi
 
 for section in \
     "SYSTEM INFORMATION" \

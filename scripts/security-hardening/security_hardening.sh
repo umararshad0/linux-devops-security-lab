@@ -32,38 +32,27 @@ else
     echo
     echo "[1] SSH CONFIGURATION"
 
-    SSH_CONFIG="/etc/ssh/sshd_config"
+    # Ask sshd for the effective settings. This honors Include files and
+    # first-value-wins precedence. Match blocks are not evaluated.
+    SSHD_BIN="$(command -v sshd || echo /usr/sbin/sshd)"
 
-    if [ -r "$SSH_CONFIG" ]; then
-        permit_root=$(awk '
-            /^[[:space:]]*#/ {next}
-            tolower($1) == "permitrootlogin" {value=tolower($2)}
-            END {print value}
-        ' "$SSH_CONFIG")
-
-        password_auth=$(awk '
-            /^[[:space:]]*#/ {next}
-            tolower($1) == "passwordauthentication" {value=tolower($2)}
-            END {print value}
-        ' "$SSH_CONFIG")
+    if [ -x "$SSHD_BIN" ] && ssh_settings="$("$SSHD_BIN" -T 2>/dev/null)"; then
+        permit_root=$(awk '$1 == "permitrootlogin" {print $2}' <<< "$ssh_settings")
+        password_auth=$(awk '$1 == "passwordauthentication" {print $2}' <<< "$ssh_settings")
 
         if [ "$permit_root" = "no" ]; then
             pass "SSH root login is disabled."
-        elif [ -z "$permit_root" ]; then
-            review "SSH PermitRootLogin is not explicitly configured."
         else
-            fail "SSH root login setting is: $permit_root"
+            fail "SSH root login setting is: ${permit_root:-unknown}"
         fi
 
         if [ "$password_auth" = "no" ]; then
             pass "SSH password authentication is disabled."
-        elif [ -z "$password_auth" ]; then
-            review "SSH PasswordAuthentication is not explicitly configured."
         else
             review "SSH password authentication is enabled."
         fi
     else
-        review "SSH configuration unavailable."
+        review "Unable to read effective SSH configuration (try sudo)."
     fi
 
     echo
@@ -85,7 +74,7 @@ else
             if [ -z "$permissions" ]; then
                 review "Could not inspect permissions: $file"
             elif [ "$file" = "/etc/shadow" ]; then
-                if [ "$permissions" = "400" ] || [ "$permissions" = "600" ]; then
+                if [[ "$permissions" =~ ^(0|400|600|640)$ ]]; then
                     pass "$file permissions are restrictive ($permissions)."
                 else
                     fail "$file has permissions $permissions."
@@ -104,7 +93,9 @@ else
     echo "[4] FIREWALL STATUS"
 
     if command -v ufw >/dev/null 2>&1; then
-        if ufw status 2>/dev/null | grep -q "Status: active"; then
+        if ! ufw_status="$(ufw status 2>/dev/null)"; then
+            review "Unable to read UFW status (try sudo)."
+        elif grep -q "Status: active" <<< "$ufw_status"; then
             pass "UFW firewall is active."
         else
             fail "UFW firewall is not active."
