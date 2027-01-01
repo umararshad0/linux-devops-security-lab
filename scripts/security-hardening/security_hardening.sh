@@ -2,6 +2,12 @@
 
 set -u
 
+if [ "${1:-}" = "--help" ]; then
+    echo "Usage: bash scripts/security-hardening/security_hardening.sh [--help]"
+    echo "Check hardening settings."
+    exit 0
+fi
+
 PASS=0
 FAIL=0
 REVIEW=0
