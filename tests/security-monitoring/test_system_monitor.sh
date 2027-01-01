@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+SCRIPT="scripts/security-monitoring/system_monitor.sh"
+
+echo "Testing system monitor..."
+
+bash -n "$SCRIPT"
+
+output="$(bash "$SCRIPT")"
+
+for section in \
+    "SYSTEM INFORMATION" \
+    "CPU UTILIZATION" \
+    "MEMORY UTILIZATION" \
+    "DISK UTILIZATION" \
+    "PROCESS MONITORING" \
+    "SYSTEM SERVICE MONITORING" \
+    "AUTHENTICATION LOG MONITORING" \
+    "MONITORING SUMMARY"
+do
+    if ! grep -q "$section" <<< "$output"; then
+        echo "FAIL: Missing section: $section"
+        exit 1
+    fi
+done
+
+echo "PASS: All monitoring sections are present."
+echo "PASS: System monitor syntax is valid."
