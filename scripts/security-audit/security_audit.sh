@@ -11,7 +11,7 @@ report_result() {
     local status="$1"
     local message="$2"
 
-    printf '[%s] %s\\n' "$status" "$message"
+    printf '[%s] %s\n' "$status" "$message"
 
     case "$status" in
         PASS) PASS_COUNT=$((PASS_COUNT + 1)) ;;
