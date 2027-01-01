@@ -138,9 +138,12 @@ echo
 echo "[7] AUTHENTICATION LOG MONITORING"
 
 if command -v journalctl >/dev/null 2>&1; then
-    failed_logins=$(journalctl --since "24 hours ago" --no-pager 2>/dev/null |
-        grep -ci "failed password" || true)
-    info "Failed password events in the last 24 hours: ${failed_logins:-0}"
+    if logs=$(journalctl --since "24 hours ago" --no-pager 2>/dev/null); then
+        failed_logins=$(grep -ci "failed password" <<< "$logs" || true)
+        info "Failed password events in the last 24 hours: $failed_logins"
+    else
+        info "Unable to read authentication logs."
+    fi
 else
     info "journalctl unavailable; authentication log check skipped."
 fi
