@@ -2,6 +2,12 @@
 
 set -u
 
+if [ "${1:-}" = "--help" ]; then
+    echo "Usage: bash scripts/security-monitoring/system_monitor.sh [--help]"
+    echo "Report system health."
+    exit 0
+fi
+
 CPU_THRESHOLD="${CPU_THRESHOLD:-80}"
 MEMORY_THRESHOLD="${MEMORY_THRESHOLD:-80}"
 DISK_THRESHOLD="${DISK_THRESHOLD:-80}"
