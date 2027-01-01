@@ -66,11 +66,15 @@ fi
 echo
 echo "[3] SSH Root Login Configuration"
 
-if command -v sshd >/dev/null 2>&1; then
-    sshd -T 2>/dev/null | grep -i '^permitrootlogin ' || \
-        echo "REVIEW: Unable to read effective SSH configuration"
+SSHD_BIN="$(command -v sshd || echo /usr/sbin/sshd)"
+if [ ! -x "$SSHD_BIN" ]; then
+    report_result INFO "SSH server is not installed"
+elif ! settings="$("$SSHD_BIN" -T 2>/dev/null)"; then
+    report_result REVIEW "Unable to read effective SSH configuration"
+elif grep -qx "permitrootlogin no" <<< "$settings"; then
+    report_result PASS "SSH root login is disabled"
 else
-    echo "INFO: SSH server is not installed"
+    report_result FAIL "SSH root login is not fully disabled"
 fi
 
 echo
