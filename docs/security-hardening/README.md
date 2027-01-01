@@ -45,3 +45,7 @@ The script exits with status 1 when failures are detected.
 This utility only reads system configuration. It does not modify SSH settings, firewall rules, file permissions or update services.
 
 Linux-specific checks are skipped on macOS.
+
+## Privileges
+
+Run with sudo to read SSH and firewall settings.
